@@ -1,1 +1,4 @@
-# Hello Git  echo My first Git and Git and GitHub project.  echo - Tech used: Git, GitHub, HTML  echo - Learned: init, add, commit, push, clone, pull, gitignore 
+# Hello Git 
+My first Git and GitHub project. 
+- Tech used: Git, GitHub, HTML 
+- Learned: init, add, commit, push, clone, pull, gitignore 
